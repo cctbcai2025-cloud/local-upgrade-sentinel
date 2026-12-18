@@ -4,21 +4,64 @@
   "private": true,
   "type": "module",
   "main": "lib/index.js",
-  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
-  "engines": { "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0" },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
   "dshGo": {
     "v": 1,
-    "title": { "zh": "升級哨兵", "en": "Upgrade sentinel" },
+    "title": {
+      "zh": "升級哨兵",
+      "en": "Upgrade sentinel"
+    },
     "icon": "bolt",
     "contributes": {
       "composer.strip": [
-        { "id": "sentinel-status", "icon": "chart", "panel": "sentinel-panel" }
+        {
+          "id": "sentinel-status",
+          "icon": "chart",
+          "panel": "sentinel-panel"
+        }
       ],
       "panels": [
-        { "id": "sentinel-panel", "title": "升級哨兵", "icon": "chart", "placement": ["session.tab", "features"] }
+        {
+          "id": "sentinel-panel",
+          "title": "升級哨兵",
+          "icon": "chart",
+          "placement": [
+            "session.tab",
+            "features"
+          ]
+        }
       ],
       "composer.tools": [
-        { "id": "sentinel-run", "label": { "zh": "相容性巡看", "en": "Check" }, "icon": "refresh" }
+        {
+          "id": "sentinel-run",
+          "label": {
+            "zh": "相容性巡看",
+            "en": "Check"
+          },
+          "icon": "refresh"
+        }
+      ],
+      "turn.note": [
+        {
+          "id": "sentinel-turn"
+        }
+      ],
+      "composer.actions": [
+        {
+          "id": "sentinel-check",
+          "label": {
+            "zh": "相容检查",
+            "en": "Check"
+          },
+          "icon": "refresh"
+        }
       ]
     }
   }
