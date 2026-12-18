@@ -46,6 +46,14 @@
             "en": "Check"
           },
           "icon": "refresh"
+        },
+        {
+          "id": "sentinel-batch",
+          "label": {
+            "zh": "批次升級",
+            "en": "Batch"
+          },
+          "icon": "download"
         }
       ],
       "turn.note": [
@@ -61,6 +69,14 @@
             "en": "Check"
           },
           "icon": "refresh"
+        },
+        {
+          "id": "sentinel-translate",
+          "label": {
+            "zh": "永久相容",
+            "en": "Compat"
+          },
+          "icon": "bolt"
         }
       ]
     }
