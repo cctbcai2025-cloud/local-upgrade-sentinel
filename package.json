@@ -54,6 +54,14 @@
             "en": "Batch"
           },
           "icon": "download"
+        },
+        {
+          "id": "sentinel-auto-fix",
+          "label": {
+            "zh": "自動修復異常插件",
+            "en": "Auto-fix"
+          },
+          "icon": "wrench"
         }
       ],
       "turn.note": [
